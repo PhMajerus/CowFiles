@@ -190,6 +190,13 @@ This uses Unicode 16.0 octants and ANSI/VT colors (256 colors).
 It is based on the GitHub octocat mascot loading animation.
 
 
+### pengo
+![pengo](images/pengo.png)
+
+This uses Unicode 16.0 octants and ANSI/VT colors (256 colors).
+It is based on the original arcade game Pengo.
+
+
 ### sxl-pikachu
 ![sxl-pikachu](images/sxl-pikachu.png)
 

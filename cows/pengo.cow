@@ -1,0 +1,12 @@
+##
+## Pengo
+## Adapted from arcade game sprite to Octants (Unicode 16.0) and VT 256-colors coloring
+## by Philippe Majerus (http://www.phm.lu/)
+##
+$the_cow = <<EOC;
+        $thoughts    \x1B[0;38;5;196m\x{1CEA0}\x{1CDCB}\x{2584}\x{2584}\x{2582}\x1B[m
+         $thoughts \x1B[38;5;46m\x{1CD18}\x{2584}\x1B[48;5;196;38;5;16m\x{1FBE7}\x1B[48;5;189m\x{1FBE6}\x1B[38;5;196m\x{1CDD6}\x1B[48;5;46m\x{1CD02}\x{259C}\x1B[49m\x{258C}\x1B[m
+             \x1B[38;5;196;48;5;189m\x{1FB82}\x{2580}\x{1CDAB}\x1B[48;5;46m\x{258C}\xA0\x1B[49m\x{1CDC0}\x1B[m
+             \x1B[38;5;189m\x{1CD26}\x{2588}\x1B[48;5;196m\x{258C}\xA0\x1B[38;5;46m\x{1CDAB}\x{258C}\x1B[m
+              \x1B[38;5;46m\x{1CD2F}\x{1CD33}\x{1CD34}\x{1CD09}\x{1CEA8}\x1B[m
+EOC
